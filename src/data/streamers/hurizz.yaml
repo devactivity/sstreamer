@@ -11,7 +11,7 @@ channels:
 verified: true
 avatar: ./avatars/hurizz.png
 name: hurizz
-updated: '2027-01-01'
+updated: '2027-01-02'
 schedule:
   recurring:
     - days:
